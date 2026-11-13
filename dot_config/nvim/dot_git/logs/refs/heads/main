@@ -1,0 +1,39 @@
+0000000000000000000000000000000000000000 bdb6f397738c3986cd8d9fbb4eb7090c44db9de2 Vincent Pena <joempena26@gmail.com> 1771534403 -0800	commit (initial): gitignore
+bdb6f397738c3986cd8d9fbb4eb7090c44db9de2 938b2a3e79107ee7df9ec020a217fabd5c1b551b Vincent Pena <joempena26@gmail.com> 1771534442 -0800	commit: Initial LazyVim setup
+938b2a3e79107ee7df9ec020a217fabd5c1b551b 26827bbe31c1fc39b5d2001e4d171848f4559055 Vincent Pena <joempena26@gmail.com> 1772342275 -0800	commit: Reset config
+26827bbe31c1fc39b5d2001e4d171848f4559055 452f6edebb0a40de6a59e36a78fdacfd709787b5 Vincent Pena <joempena26@gmail.com> 1772391388 -0800	commit: Change shell to fish, modify theme
+452f6edebb0a40de6a59e36a78fdacfd709787b5 0694dd217c784052db18d862d88dd535021a0461 Vincent Pena <joempena26@gmail.com> 1772648216 -0800	pull --no-edit: Fast-forward
+0694dd217c784052db18d862d88dd535021a0461 6ea08d2dae218037687bc1cf1133a43aefbf2aa1 Vincent Pena <joempena26@gmail.com> 1772845734 -0800	pull --no-edit: Fast-forward
+6ea08d2dae218037687bc1cf1133a43aefbf2aa1 a22242441fbfaf56f9d67aeffc4252fe1d59999f Vincent Pena <joempena26@gmail.com> 1772845790 -0800	commit: Update lock
+a22242441fbfaf56f9d67aeffc4252fe1d59999f e5cce77e1856dfdf91acf039c9ee5dd010dd8313 Vincent Pena <joempena26@gmail.com> 1772858818 -0800	pull --no-edit: Fast-forward
+e5cce77e1856dfdf91acf039c9ee5dd010dd8313 5341aa4b48738abc0ff74054dff78207cfd2531c Vincent Pena <joempena26@gmail.com> 1773076322 -0700	commit: lock update
+5341aa4b48738abc0ff74054dff78207cfd2531c e6ef3c35cf6bd66404cd63c384be804e72e23042 Vincent Pena <joempena26@gmail.com> 1773342535 -0700	commit: Update lock
+e6ef3c35cf6bd66404cd63c384be804e72e23042 c6ac36257584f65181af0ffcbce49a22a8c5f80a Vincent Pena <joempena26@gmail.com> 1773857720 -0700	commit: Update mason lsp packages
+c6ac36257584f65181af0ffcbce49a22a8c5f80a a4f5491e599c3a6ecea1630280f53e471208f47b Vincent Pena <joempena26@gmail.com> 1774284927 -0700	commit: Update lock
+a4f5491e599c3a6ecea1630280f53e471208f47b 7967d0f1ecf1068e70a91d7ccf04c26861e7c912 Vincent Pena <joempena26@gmail.com> 1775319651 -0500	commit: Update lock
+7967d0f1ecf1068e70a91d7ccf04c26861e7c912 20b6ad06e7bf31061765185e10e546a3dff92b18 Vincent Pena <joempena26@gmail.com> 1775328320 -0500	commit: Fix themes and remove Omarchy setup
+20b6ad06e7bf31061765185e10e546a3dff92b18 5f9b4ffe081536dfb1058a4e7530e46cb73332d8 Vincent Pena <joempena26@gmail.com> 1776320240 -0700	commit: Remove roslyn.nvim and use dotnet tool roslyn
+5f9b4ffe081536dfb1058a4e7530e46cb73332d8 ff1b100c03b90aa53c846e6cc8f7bec754d8dc3f Vincent Pena <joempena26@gmail.com> 1776837672 -0700	commit: lock update
+ff1b100c03b90aa53c846e6cc8f7bec754d8dc3f 47aa031257c9d9cfac61349c2595d4adb83c6b7c Vincent Pena <joempena26@gmail.com> 1776840160 -0700	commit: Add tailwind
+47aa031257c9d9cfac61349c2595d4adb83c6b7c ffd583de4d04b02b27ea7912e7f48fd77030a086 Vincent Pena <joempena26@gmail.com> 1776928683 -0700	commit: Lock and lsp dynamic registration
+ffd583de4d04b02b27ea7912e7f48fd77030a086 e3b2405d81ecaec6feda254c0048a6b3ce5f803e Vincent Pena <joempena26@gmail.com> 1776929549 -0700	commit: Push only in roslyn
+e3b2405d81ecaec6feda254c0048a6b3ce5f803e c28cb968a7153c90ca16253ab4ce099f3f7cac60 Vincent Pena <joempena26@gmail.com> 1777497333 -0700	commit: Change dashboard text and update lock
+c28cb968a7153c90ca16253ab4ce099f3f7cac60 5099acc62a367387da458597a81fbbdf64588aa0 Vincent Pena <joempena26@gmail.com> 1777509528 -0700	commit: Delete space between C and E
+5099acc62a367387da458597a81fbbdf64588aa0 84e74859ff0a6592d2759024a3c754fdf485d789 Vincent Pena <joempena26@gmail.com> 1778109562 -0700	commit: Add prettier extras
+84e74859ff0a6592d2759024a3c754fdf485d789 06d862c9790f7200f927b2dda0b9b646f503b768 Vincent Pena <joempena26@gmail.com> 1778268231 -0700	commit: Update lock
+06d862c9790f7200f927b2dda0b9b646f503b768 0b1558ab0b7a69ead7039ede9b5b67d19cb17ea7 Vincent Pena <joempena26@gmail.com> 1779216137 -0700	commit: Update lock
+0b1558ab0b7a69ead7039ede9b5b67d19cb17ea7 5ce016e94495d5e9b2ee8520d8bdafc612a3b9f1 Vincent Pena <joempena26@gmail.com> 1779817967 -0700	commit: Update lock
+5ce016e94495d5e9b2ee8520d8bdafc612a3b9f1 11f0482be7e142a4eba65e7beec7b91b9dc58faa Vincent Pena <joempena26@gmail.com> 1780592703 -0700	commit: Update lock
+11f0482be7e142a4eba65e7beec7b91b9dc58faa 557ab18fa5664f1a708213b90c05d958daccb9d7 Vincent Pena <joempena26@gmail.com> 1781494324 -0700	commit: Add agy cli
+557ab18fa5664f1a708213b90c05d958daccb9d7 60c74c6137399ac93c617da0deb032317170485c Vincent Pena <joempena26@gmail.com> 1781722552 -0700	commit: Changes to dashboard
+60c74c6137399ac93c617da0deb032317170485c bd00c8e8e92e688a722bf98a13579c81cc29824d Vincent Pena <joempena26@gmail.com> 1781891793 -0600	commit: Remove process 0 autocmd message
+bd00c8e8e92e688a722bf98a13579c81cc29824d 3df964015952b8f90bbbc3a3f9aeb6d6b7e395b6 Vincent Pena <joempena26@gmail.com> 1781893730 -0600	commit: Update lock
+3df964015952b8f90bbbc3a3f9aeb6d6b7e395b6 66b1e530d48821931e168bba1d9de0d4a4644f7b Vincent Pena <joempena26@gmail.com> 1781893860 -0600	commit: Remove custom registry Mason
+66b1e530d48821931e168bba1d9de0d4a4644f7b 18d6b9034ea69fb466f6b245b6722375f048af8a Vincent Pena <joempena26@gmail.com> 1781895295 -0600	commit: Disable roslyn_ls pull checks
+18d6b9034ea69fb466f6b245b6722375f048af8a 757b294affb5768dc2c8a80ea0c24399c1da275d Vincent Pena <joempena26@gmail.com> 1783739885 -0700	pull --no-edit: Fast-forward
+757b294affb5768dc2c8a80ea0c24399c1da275d 508951c89e37ef6a7ec03dcb43dae02d5afec31a Vincent Pena <joempena26@gmail.com> 1783740623 -0700	commit: Update lock
+508951c89e37ef6a7ec03dcb43dae02d5afec31a 379ae9ea98a7a9f1475b025306d1fabf996367b7 Vincent Pena <joempena26@gmail.com> 1784998207 -0700	commit: Update lock
+379ae9ea98a7a9f1475b025306d1fabf996367b7 725c1604bfc0d86886d7ed4bd1059a8019184bb8 Vincent Pena <joempena26@gmail.com> 1785990822 -0700	commit: Update lock
+725c1604bfc0d86886d7ed4bd1059a8019184bb8 0dbac6e5273921255ee037a0f78d8eda7fef5197 Vincent Pena <joempena26@gmail.com> 1790556464 -0700	commit: Update lock
+0dbac6e5273921255ee037a0f78d8eda7fef5197 52b51bf0935f0181e55795e80762469099612327 Vincent Pena <joempena26@gmail.com> 1792554635 -0700	pull --no-edit: Fast-forward
+52b51bf0935f0181e55795e80762469099612327 d27942fb6fd0bcb672e602426011c411faa48c9d Vincent Pena <joempena26@gmail.com> 1793069548 -0700	commit: Update lock
