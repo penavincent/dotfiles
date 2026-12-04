@@ -221,7 +221,8 @@ run = 'move-node-to-workspace 4'
 
 # Steam - S
 [[on-window-detected]]
-if.app-id = 'com.valvesoftware.steam'
+if.app-id = 'com.valvesoftware.steam.helper'
+check-further-callbacks = true
 run = 'move-node-to-workspace S'
 
 # Windows App - W
@@ -256,6 +257,12 @@ run = 'layout floating tiling'
 [[on-window-detected]]
 if.app-id = 'com.apple.FaceTime'
 run = 'layout floating tiling'
+
+# Steam popups / dialogs
+[[on-window-detected]]
+if.app-id = 'com.valvesoftware.steam.helper'
+if.window-title-regex-substring = 'Steam Settings|Special Offers|Friends List'
+run = 'layout floating'
 
 # 1Password
 [[on-window-detected]]
